@@ -23,4 +23,4 @@ jobs:
           echo "$SSH_KEY" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
           ssh-keyscan -p 65002 62.72.50.210 >> ~/.ssh/known_hosts
           rsync -avz --delete -e "ssh -p 65002 -i ~/.ssh/id_ed25519" \
-            dist/ u296104006@62.72.50.210:domains/arcbrim.com/public_html/
+            dist/ u296104006@62.72.50.210:domains/arcbrimbuilders.com/public_html/
