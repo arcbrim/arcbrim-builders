@@ -1,3 +1,5 @@
 ---
-return Astro.redirect('/admin/index.html', 302);
+// The TinaCMS editor only runs locally (npm run cms). It isn't published, so
+// on the live site /admin goes to the home page instead of redirecting to itself.
+return Astro.redirect(import.meta.env.DEV ? '/admin/index.html' : '/', 302);
 ---
